@@ -7,9 +7,8 @@ Používateľ si vie pozrieť live a nadchádzajúce zápasy podľa športu/ligy
 
 ## Demo / nasadená verzia
 
-> Doplň vlastnú URL z Vercelu / Netlify:
 
-**Nasadená verzia:** https://tvoja-verzia-na-verceli.vercel.app
+**Nasadená verzia Vercel:** https://rundown-client.vercel.app/
 
 ---
 
@@ -126,3 +125,24 @@ lib/
 
 types/
   rundown.ts               # TS typy (Sport, Event, Team, Score, MatchSummary, ...)
+
+
+## Lokálne spustenie
+ 
+1. git clone https://github.com/JozefDao/rundown-client.git
+   cd rundown-client
+
+2. npm install
+
+3. V koreňovom priečinku projektu vytvor súbor .env.local a doplň:
+    THERUNDOWN_API_KEY=3c773284bamsh2c917b9e5d10d72p131906jsn023755037167
+    THERUNDOWN_API_HOST=therundown-therundown-v1.p.rapidapi.com
+    RUNDOWN_API_BASE=https://therundown-therundown-v1.p.rapidapi.com
+    AUTH_SECRET=cfb167b20a4141acc16ece0d5ac7894f4296c869056f13aafe1271a0e999d8b1
+    NEXTAUTH_URL=http://localhost:3000
+
+4. npm run dev
+
+5. Otvor aplikáciu v prehliadači -- http://localhost:3000  
+
+
