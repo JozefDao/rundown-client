@@ -135,7 +135,7 @@ types/
 2. npm install
 
 3. V koreňovom priečinku projektu vytvor súbor .env.local a doplň:
-    THERUNDOWN_API_KEY=3c773284bamsh2c917b9e5d10d72p131906jsn023755037167
+    THERUNDOWN_API_KEY=d05d599cb5msh79bc66490ef9548p152459jsncef0a55fe8da
     THERUNDOWN_API_HOST=therundown-therundown-v1.p.rapidapi.com
     RUNDOWN_API_BASE=https://therundown-therundown-v1.p.rapidapi.com
     AUTH_SECRET=cfb167b20a4141acc16ece0d5ac7894f4296c869056f13aafe1271a0e999d8b1
